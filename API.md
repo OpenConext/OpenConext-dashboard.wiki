@@ -18,3 +18,5 @@ An example cURL showing all parameters:
 ```
 curl -u 'admin:secret' -H 'Content-Type: application/json' -X PUT -d '{"idpEntityId":"http://mock-idp","spEntityId":"http://mock-sp","ownName":"John Doe","ownEmail":"jdoe@example.com","typeMetaData":"saml20_sp"}' 'http://localhost:8280/spDashboard/api/serviceConnectionRequest'
 ```
+
+The endpoint is secured with Basic Authentication. See the private Ansible gitlab project for username / password.
